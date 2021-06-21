@@ -105,13 +105,15 @@ Se pudieron concluir a cabalidad todos los objetivos esperados dentro de del dis
 
 * **Pantalla de inicio y complementarias:**
 
+
 | Figura 1         | Figura 2  | Figura 3 |
 | ----------------- | --------- | ----------- |
-|    <img src="https://drive.google.com/file/d/1KyGocHJ3VYUmbtKBOXf8vR9x4J2-tcNj/view?usp=sharing.png" width="250">     | imagen    |     imgaaen |
+|   ![Menú](https://user-images.githubusercontent.com/83249731/122828553-12180b80-d2a3-11eb-9199-db294ddee470.png) |  ![Instrucciones](https://user-images.githubusercontent.com/83249731/122828667-31169d80-d2a3-11eb-87ca-d11e20aacedf.png)|  ![Creditos](https://user-images.githubusercontent.com/83249731/122828802-5dcab500-d2a3-11eb-8fad-60545fa98cc2.png)|
 |   Figura 4        | Figura 5  | Figura 6    |
-| imagen            | imagen    | imgagen     |
+|![Best scores](https://user-images.githubusercontent.com/83249731/122829316-142e9a00-d2a4-11eb-9a3e-eccd769e0c63.png)| ![WinnerScreen](https://user-images.githubusercontent.com/83249731/122829458-450ecf00-d2a4-11eb-85b3-72b9adcf70dd.png)   | ![ScreenGO](https://user-images.githubusercontent.com/83249731/122829507-56f07200-d2a4-11eb-92c7-14a2d7ce0861.png)|
 |Figura 7           | Figura 8  | Figura 9    |
-|     imagen        | imagen    | imagen      |
+|   ![Nivel1](https://user-images.githubusercontent.com/83249731/122829964-e9911100-d2a4-11eb-8d0f-55c5683bce90.png)| ![Nivel2](https://user-images.githubusercontent.com/83249731/122830267-57d5d380-d2a5-11eb-8c8e-a02ab268e62b.png)|![Nivel3](https://user-images.githubusercontent.com/83249731/122830312-67edb300-d2a5-11eb-99e4-8f5553b3c5a2.png)
+
 
 
 
