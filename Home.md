@@ -105,11 +105,17 @@ Se pudieron concluir a cabalidad todos los objetivos esperados dentro de del dis
 
 * **Pantalla de inicio y complementarias:**
 
+| Figura 1         | Figura 2  | Figura 3 |
+| ----------------- | --------- | ----------- |
+|  [Menu] (Menú.pgn)      | imagen    |     imgaaen |
+|   Figura 4        | Figura 5  | Figura 6    |
+| imagen            | imagen    | imgagen     |
+|Figura 7           | Figura 8  | Figura 9    |
+|     imagen        | imagen    | imagen      |
 
-**"Se supone que aqui se colocan las imagenes que no sé como poner :v"**
 
 Como se denota en las figuras anteriores, la pantalla de inicio tiene acceso a ventanas
-diferentes, en estas figuras que se observan después de la pantalla de inicio son pantallas complementarias  de información sobre programa para conocimientoel usuario, las cuales indican por quienes y en donde fue realizado el videojuego, las instrucciones que debe de seguir para poder jugar de una manera correcta, y su puntaje
+diferentes, en estas figuras que se observan después de la pantalla de inicio son pantallas complementarias  de información sobre programa para conocimiento del usuario, las cuales indican por quienes y en donde fue realizado el videojuego, las instrucciones que debe de seguir para poder jugar de una manera correcta, y su puntaje
 una vez que ya haya acabado su partida.
 
 * **Niveles y objetos del de juego:**
@@ -138,6 +144,7 @@ una vez que ya haya acabado su partida.
 
 Ninguna porque nuestro proyecto es perfecto :3
 (Quizás se nos ocurra alguna :v)
+
 
 
 
