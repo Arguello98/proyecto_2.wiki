@@ -98,7 +98,7 @@ Cada segundo que la nave se mantenga en juego, se sumará una cantidad de puntos
     
         Una vez que la lista queda dividida en sublistas, una correspondiente a los elementos menores al pivote y otra a los mayores al pivote, se repite este método recursivo para las sublistas, esto hasta que la lista quede completamente ordenada.
 
-        Para la implementación de este algoritmo dentro del proyecto, este recibe una lista compuesta por el nombre del jugador y el puntaje obtenido en partida ([[“Nombre”, Score1], [“Nombre”, Score2], [“Nombre”, Score3]]), en donde se toma en cuenta el valor numérico dentro de la sublista, y mantiene el  nombre del usuario dentro en la lista en cada una de las divisiones, esto para que en el *leaderboard* .se pueda ver el nombre del usuario junto a su respectiva puntuación.
+        Para la implementación de este algoritmo dentro del proyecto, este recibe una lista compuesta por el nombre del jugador y el puntaje obtenido en partida ([[[[“Nombre”, Score1], [“Nombre”, Score2], [“Nombre”, Score3]]]]), en donde se toma en cuenta el valor numérico dentro de la sublista, y mantiene el  nombre del usuario dentro en la lista en cada una de las divisiones, esto para que en el *leaderboard* .se pueda ver el nombre del usuario junto a su respectiva puntuación.
 
 ## Resultados
 Se pudieron concluir a cabalidad todos los objetivos esperados dentro de del diseño del programa, entre los cuales están:
