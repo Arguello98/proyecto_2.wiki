@@ -34,8 +34,14 @@ Cada segundo que la nave se mantenga en juego, se sumará una cantidad de puntos
             player.y -= VEL
 	```
 
-	* Explicación del código bla bla bla bla y más bla
-	
+	* La función de movimiento actúa de tal forma en la que la nave recibe las teclas presionadas y dependiendo de cuál sea la tecla presionada (derecha, izquierda, arriba o abajo) se mueve la cantidad de pixeles que se determina por la variable "VEL" 
+    En caso de que la tecla presionada sea la flecha izquierda se mueve hacia la izquierda, siempre y cuando el valor de la coordenada X de la nave no sea menor a 0, porque en tal caso se saldría de la pantalla.
+
+        Lo mismo sucede cuando se presiona la tecla derecha, pero en caso de el borde la derecha a parte de verificar la posición x, se tiene que sumar el ancho de la imagen para verificar que no se salga del límite derecho o el límite inferior.
+        
+        De la misma manera se han de verificar las coordenadas en Y para el movimiento de arriba y abajo, esto con el fin de que la nave no se salga de su respectiva pantalla de juego.
+
+
 * **Movimiento de los asteroides:**
 	```
 	    def movimiento_cubos(lista):
@@ -61,7 +67,10 @@ Cada segundo que la nave se mantenga en juego, se sumará una cantidad de puntos
                     i[0].y += i[2]
 	```
 	
-	* Explicación del código bla bla bla bla y más bla
+	* El movimiento de los asteroides funciona recibiendo una lista conteniendo la cantidad de enemigos y cada elemento de la lista contiene el objeto de *Rect* que es *hitbox* de los enemigos, además de esto contiene  una velocidad en el eje X y una velocidad en el eje Y, dicha  velocidad se mantiene hasta que choca con algún borde de la pantalla, cuando esto ocurre se invierte el valor del eje en el cual colisionó, aparte de generar un valor aleatorio en el otro eje para que el movimiento se pueda considerar como aleatorio.
+
+        Por ejemplo, si un asteroide choca con el lado izquierdo de la pantalla se invierte la dirección en X para que el asteroide se mueva hacía la derecha, además de lo anterior mencionado se genera un valor que puede ser tanto positivo como negativo para que se modifique la velocidad en el eje en el que se está moviendo el asteroide, procedentemente el asteroide tendrá la capacidad de  moverse hacia arriba o hacia bajo sin importar cual haya sido su valor inicial antes del golpe.
+
 * **Quicksort:**
 	```
 	def dividir_lista(lista):
@@ -83,8 +92,14 @@ Cada segundo que la nave se mantenga en juego, se sumará una cantidad de puntos
         return quicksort(lista_menor) + [pivote] + quicksort    (lista_mayor)
 	```
 	
-    * Explicación del código bla bla bla bla y más bla
-	
+    * El *quicksort* se define como un algoritmo de ordenamiento en el cual elige un elemento del conjunto (la lista) a ordenar, el cual es llamado como “pivote”.
+    Este ayuda para poder resituar los demás elementos de la lista a cada lado del pivote, de esta manera se puede obtener que todos los elementos menores queden situados a un lado y al otro lado todos los elementos mayores al pivote. Los elementos que son iguales al pivote ocupan el mismo lugar que le corresponderá en la lista ordenada.
+
+    
+        Una vez que la lista queda dividida en sublistas, una correspondiente a los elementos menores al pivote y otra a los mayores al pivote, se repite este método recursivo para las sublistas, esto hasta que la lista quede completamente ordenada.
+
+        Para la implementación de este algoritmo dentro del proyecto, este recibe una lista compuesta por el nombre del jugador y el puntaje obtenido en partida ([[“Nombre”, Score1], [“Nombre”, Score2], [“Nombre”, Score3]]), en donde se toma en cuenta el valor numérico dentro de la sublista, y mantiene el  nombre del usuario dentro en la lista en cada una de las divisiones, esto para que en el *leaderboard* .se pueda ver el nombre del usuario junto a su respectiva puntuación.
+
 ## Resultados
 Se pudieron concluir a cabalidad todos los objetivos esperados dentro de del diseño del programa, entre los cuales están:
 
