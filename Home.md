@@ -107,11 +107,12 @@ Se pudieron concluir a cabalidad todos los objetivos esperados dentro de del dis
 
 | Figura 1         | Figura 2  | Figura 3 |
 | ----------------- | --------- | ----------- |
-|  [Menu] (Menú.pgn)      | imagen    |     imgaaen |
+|    <img src="https://drive.google.com/file/d/1KyGocHJ3VYUmbtKBOXf8vR9x4J2-tcNj/view?usp=sharing.png" width="250">     | imagen    |     imgaaen |
 |   Figura 4        | Figura 5  | Figura 6    |
 | imagen            | imagen    | imgagen     |
 |Figura 7           | Figura 8  | Figura 9    |
 |     imagen        | imagen    | imagen      |
+
 
 
 Como se denota en las figuras anteriores, la pantalla de inicio tiene acceso a ventanas
