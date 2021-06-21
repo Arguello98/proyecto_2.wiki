@@ -89,7 +89,7 @@ Cada segundo que la nave se mantenga en juego, se sumará una cantidad de puntos
         if lista == []:
             return lista
         lista_menor, pivote, lista_mayor = dividir_lista(lista)
-        return quicksort(lista_menor) + [pivote] + quicksort    (lista_mayor)
+        return quicksort(lista_menor) + [pivote] + quicksort(lista_mayor)
 	```
 	
     * El *quicksort* se define como un algoritmo de ordenamiento en el cual elige un elemento del conjunto (la lista) a ordenar, el cual es llamado como “pivote”.
